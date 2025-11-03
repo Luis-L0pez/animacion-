@@ -1,0 +1,7 @@
+{
+    "files.associations": {
+        "chrono": "cpp",
+        "*.hpp": "cpp",
+        "*.h": "cpp"
+    }
+}
